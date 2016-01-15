@@ -47,7 +47,7 @@ C code:
 6502 code:
 
 ```assembly
-                            ORG $900
+                                  ORG $900
     0900: B9 00 10       Y2HGRADR LDA   YHgrLo, Y
     0903: 85 26                   STA   GBASL
     0905: B9 00 11                LDA   YHgrHi, Y
